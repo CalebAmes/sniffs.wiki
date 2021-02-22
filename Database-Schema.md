@@ -31,6 +31,7 @@
 | `latitude`       | decimal    | (6,9)                        |
 | `userId`         | integer    | not null                     |
 | `categoriesId`   | integer    |                              |
+| `groupsId`       | integer    |                              |
 
 ## `Events`
 
@@ -38,7 +39,7 @@
 |:-----------------|:-----------|:-----------------------------|
 | `id`             | integer    | not null, primary key        |
 | `name`           | string     | not null                     |
-| `descripeion`    | string     | not null                     |
+| `description`    | string     | not null                     |
 | `startDate`      | date       | not null                     |
 | `endDate`        | date.      | not null                     |
 | `cover photo`    | string     |                              |
