@@ -10,7 +10,7 @@
 | `createdAt`     | timestamp  | not null                     |
 | `updatedAt`     | timestamp  | not null                     |
 
-## Categories
+## `Categories`
 
 | column name      | data type  |  details                     |
 |:-----------------|:-----------|:-----------------------------|
@@ -61,6 +61,7 @@
 | column name     | data type  |  details                     |
 |:----------------|:-----------|:-----------------------------|
 | `id`            | integer    | not null, primary key        |
+| `name`          | string     | not null                     |
 | `userId`        | integer    | not null, unique             |
 | `eventId`       | integer    | not null                     |
 | `categoriesId`  | integer    | not null                     |
