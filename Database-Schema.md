@@ -63,7 +63,6 @@
 | `userId`        | integer    | not null, unique             |
 | `eventId`       | integer    | not null                     |
 | `categoriesId`  | integer    | not null                     |
-| `comments`      | string     | not null                     |
 | `createdAt`     | timestamp  | not null                     |
 | `updatedAt`     | timestamp  | not null                     |
 
